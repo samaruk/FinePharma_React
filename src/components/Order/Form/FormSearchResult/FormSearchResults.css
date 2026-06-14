@@ -1,0 +1,20 @@
+.form-search-result .card{
+    border-left: 1px solid var(--primary);
+    border-right: 1px solid var(--primary);
+}
+.form-search-result .card:hover .price,
+.form-search-result .card:hover
+{
+    background: var(--primary) !important;
+    color: white !important;
+}
+
+.form-search-result .card:last-child{
+    border-bottom: 1px solid var(--primary);
+}
+
+.form-search-result .card:nth-child(even){
+    background: var(--foreground);
+    border-left: 1px solid var(--primary);
+    border-right: 1px solid var(--primary);
+}

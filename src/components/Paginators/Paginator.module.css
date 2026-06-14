@@ -1,0 +1,38 @@
+.paginator ul{
+    display: flex;
+    padding-left: 0;
+    list-style: none;
+    border-radius: .25rem;
+}
+
+.paginator ul li {
+    padding: .5rem .8rem;
+    border: 1px solid rgb(182, 182, 182);
+    border-left: none;
+    color: black;
+}
+.paginator ul li:last-child {
+    border-top-right-radius: .25rem;
+    border-bottom-right-radius: .25rem;
+}
+.paginator ul li:first-child {
+    border-left: 1px solid rgb(182, 182, 182);
+    border-top-left-radius: .25rem;
+    border-bottom-left-radius: .25rem;
+}
+.paginator ul li:hover {
+    background: var(--primary);
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+.paginator ul li.active {
+    background: var(--primary);
+    color: var(--text-secondary);
+}
+.paginator ul li.disabled {
+    background: #f5f6f7;
+    color: #cbcbcb;
+}
+.paginator ul li.disabled:hover {
+    cursor: not-allowed;
+}

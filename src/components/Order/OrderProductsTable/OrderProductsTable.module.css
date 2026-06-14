@@ -1,0 +1,83 @@
+.order-table table {
+  border: 1px #a39485 solid;
+  font-size: 0.9em;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 0.125rem;
+  overflow: hidden;
+}
+
+.order-table th {
+  text-align: left;
+}
+
+.order-table thead {
+  font-weight: bold;
+  color: #fff;
+  background: #73685d;
+  border-radius: 0.125rem;
+
+}
+
+.order-table td,
+.order-table th {
+  padding: .75em 0.75em;
+  vertical-align: middle;
+}
+
+.order-table td {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  background: #fff;
+}
+
+.order-table a {
+  color: #73685d;
+}
+
+@media all and (max-width: 768px) {
+    .order-table table,
+    .order-table thead,
+    .order-table tbody,
+    .order-table th,
+    .order-table td,
+    .order-table tr {
+    display: block;
+  }
+
+  .order-table th {
+    text-align: right;
+  }
+
+  .order-table table {
+    position: relative;
+    padding-bottom: 0;
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .order-table thead {
+    float: left;
+    white-space: nowrap;
+  }
+
+  .order-table tbody {
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .order-table tr {
+    display: inline-block;
+    vertical-align: top;
+  }
+
+  .order-table th {
+    border-bottom: 1px solid #a39485;
+  }
+
+  .order-table td {
+    border-bottom: 1px solid #e5e5e5;
+  }
+}

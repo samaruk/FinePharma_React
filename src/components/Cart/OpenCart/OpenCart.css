@@ -1,0 +1,12 @@
+.cart--expan{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto auto;
+    width: 400px;
+}
+
+@media screen and (max-width: 400px){
+    .cart--expan{
+        width: 100vw;
+    }
+}

@@ -1,0 +1,10 @@
+.summary .toggle-btn{
+    color: black;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: text-decoration 200ms ease-in;
+}
+.summary .toggle-btn:hover{
+    text-decoration: underline;
+}

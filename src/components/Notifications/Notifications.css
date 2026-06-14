@@ -1,0 +1,12 @@
+
+
+.notification__grid{
+    display: grid;
+    grid-template-columns: minmax(500px, 1fr) 360px;
+    gap: 1rem;
+}
+@media screen and (max-width: 900px) {
+    .notification__grid{
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,40 @@
+.icon-text{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+.icon-text .icon-text__text{
+    color: inherit;
+    font-weight: 600;
+    font-size: 0.88rem;
+    text-decoration: none;
+}
+.icon-text .icon-text__icon{
+    width: 1.125rem;
+    height: 1.125rem;
+}
+
+ /* size: small */
+.icon-text.small .icon-text__icon{
+    width: 1.125rem;
+    height: 1.125rem;
+}
+.icon-text.small .icon-text__icon img{
+    max-width: 100%;
+}
+.icon-text.small .icon-text__text{
+    font-size: 0.88rem;
+}
+
+/* type: danger */
+.icon-text.secondary .icon-text__text{
+    color: var(--secondary);
+}
+
+/* type: :default */
+.icon-text.default .icon-text__text{
+    color: black;
+}

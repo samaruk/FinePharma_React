@@ -1,0 +1,10 @@
+.backdrop {
+  background: #ff00002e;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 47;
+}

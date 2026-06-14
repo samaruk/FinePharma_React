@@ -1,0 +1,11 @@
+.payment-summary .grid{
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    border-bottom: none;
+}
+.payment-summary .grid:last-child{
+    border-bottom: 1px solid black;
+}
+.payment-summary .grid div:first-child{
+    border-right: 1px solid black;
+}

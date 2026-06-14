@@ -1,0 +1,98 @@
+.invoice strong{
+    font-weight: 500;
+}
+.invoice h1{
+    font-size: 1.75rem;
+    text-decoration: underline;
+    text-align: center;
+    margin: 1rem 0 2rem 0;
+}
+.invoice__top{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.invoice__top img{
+    width: 200px;
+}
+.invoice__top h2{
+    font-size: 1.6rem;
+}
+.general-info{
+    padding: 0.25rem;
+    background: #f5f5f5;
+    border-radius: 0.25rem;
+}
+.invoice__top table{
+    width: 100%;
+}
+.invoice__top td:nth-child(2n+1){
+    padding-right: 0.5rem;
+    padding-bottom: 0.25rem;
+    text-align: right;
+}
+.invoice__top td:nth-child(2n){
+    padding-left: 0.5rem;
+    text-align: left;
+}
+.invoice-mid{
+    overflow-x: auto;
+    background: #f5f5f5;
+    padding-left: 0.25rem;
+    margin-bottom: 2rem;
+}
+.invoice-mid table{
+    /* min-width: max-content; */
+    width: 100%;
+}
+.invoice-mid table, .invoice-mid td, .invoice-mid th{
+    border: 1px solid rgba(0, 0, 0, 0.26);
+    border-collapse: collapse;
+}
+.invoice-mid table tr th{
+    text-align: left;
+    font-weight: 500;
+    padding: 0.25rem 1rem;
+}
+.invoice-mid table tr td{
+    padding: 0.25rem 1rem;
+}
+.invoice__bottom{
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: end;
+}
+.invoice__bottom table td, .invoice__bottom table{
+    border-collapse: collapse;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+.invoice__bottom table td{
+    padding: 0.25rem 2rem;
+}
+.cross{
+    font-size: 0.75rem;
+    text-decoration: line-through;
+}
+@media screen and (max-width: 686px) {
+    .invoice-mid table{
+        font-size: 8px;
+    }
+}
+@media screen and (max-width: 432px) {
+    .invoice-mid table tr th{
+        padding: 0.125rem 0.5rem;
+    }
+    .invoice-mid table tr td{
+        padding: 0.125rem 0.5rem;
+    }
+}
+@media screen and (max-width: 346px) {
+    .invoice-mid table tr th{
+        padding: 0.1rem 0.2rem;
+    }
+    .invoice-mid table tr td{
+        padding: 0.1rem 0.2rem;
+    }
+}
+

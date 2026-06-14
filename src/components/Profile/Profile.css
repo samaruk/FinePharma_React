@@ -1,0 +1,14 @@
+.user-profile-form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1rem;
+}
+@media screen and (max-width: 480px) {
+    .user-profile-form{
+        grid-template-columns: 1fr;
+    }
+
+    .user-profile-form .img{
+        display: none;
+    }
+}

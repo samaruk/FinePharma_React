@@ -1,0 +1,37 @@
+.offer-card{
+    min-height: 100px;
+    background: #fff;
+    box-shadow: rgb(0 0 0 / 10%) 0 0 20px;
+    transition: all 200ms ease-in;
+    border-top: 3px solid var(--secondary);
+    border-radius: .5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+.offer-card:hover{
+    transform: translateY(-5px);
+    box-shadow: rgb(0 0 0 / 30%) 0 0 40px;
+}
+.offer-card .img{
+    width: 100px;
+}
+.offer-card img{
+    max-width: 100%;
+}
+.offer-card h2{
+    text-align: center;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    color: var(--primary);
+    cursor: default;
+}
+.offer-card p{
+    text-align: center;
+    font-weight: 600;
+    text-transform: capitalize;
+    cursor: default;
+}

@@ -1,0 +1,21 @@
+.r-tabs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--background);
+    margin-bottom: 1rem;
+}
+.r-tabs__link{
+    padding: 1em;
+    color: rgba(0, 0, 0, 0.60) !important;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+}
+.r-tabs__link:hover{
+    color: rgba(0, 0, 0, 0.85) !important;
+}
+.r-tabs__link.active{
+    color: rgba(0, 0, 0, 0.75) !important;
+    border-bottom: 2px solid var(--primary);
+}

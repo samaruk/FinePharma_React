@@ -1,0 +1,30 @@
+.grid{
+    box-shadow: 0 5px 5px -3px #0003, 0 8px 10px 1px #00000024, 0 3px 14px 2px #0000001f;
+}
+.grid__cell{
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+}
+.grid__cell:first-child{
+    padding-left: 1.5rem;
+}
+.grid__cell:last-child{
+    padding-right: 1.5rem;
+}
+.grid__row:last-child .grid__cell{
+    border-bottom: none;
+}
+.grid__header, .grid__row{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+}
+.grid__header{
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.699);
+}
+.grid__row{
+    font-weight: 400;
+    color: black;
+}

@@ -1,0 +1,13 @@
+.order-address-form .grid-address{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1rem;
+    row-gap: 0.5rem;
+    align-items: stretch;
+}
+
+@media screen and (max-width: 400px){
+    .order-address-form .grid-address{
+        grid-template-columns: 1fr;
+    }
+}

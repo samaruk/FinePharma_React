@@ -1,0 +1,10 @@
+.prescription-form .grid{
+    display: grid;
+    grid-template-columns: 1fr 2fr auto;
+    gap: 0.5rem 1rem;
+}
+@media screen and (max-width: 1000px) {
+    .prescription-form .grid{
+        grid-template-columns:  1fr;
+    }
+}

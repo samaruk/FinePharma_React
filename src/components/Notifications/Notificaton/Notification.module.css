@@ -1,0 +1,22 @@
+.notification {
+    border-left: 2px solid var(--primary);
+    background: #fff;
+    
+}
+.pointer{
+    transition: all 300ms ease-in;
+    cursor: pointer;
+}
+.notification__img {
+    min-width: 80px;
+    max-width: 80px;
+    height: 80px;    
+}
+.pointer:hover{
+    background: rgba(0,162,122,0.3);
+}
+.new{
+    font-size: .75rem;
+    font-weight: bold;
+    color: var(--primary);
+}

@@ -1,0 +1,14 @@
+
+@media screen and (max-width: 650px) {
+    .address-btn-group{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media screen and (max-width: 350px) {
+    .address-btn-group{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+.address-btn-group  button.active{
+    background: var(--primary-dark) !important;
+}

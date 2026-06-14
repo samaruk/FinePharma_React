@@ -1,0 +1,30 @@
+.category-toggler{
+    width: 21vw;
+    max-width: 279px;
+    min-width: max-content;
+    padding: 1rem 1rem;
+    background: var(--secondary);
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+    position: relative;
+    
+}
+
+.category-toggler:hover{
+    cursor: pointer;
+    background: #ff4a66;
+}
+.categories-pop-over{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 500px;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.categories-pop-over::-webkit-scrollbar {
+    display: none;
+  }

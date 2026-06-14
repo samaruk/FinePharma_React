@@ -1,0 +1,16 @@
+.add-product-form .grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 1rem;
+    row-gap: 0.5rem;
+}
+@media screen and (max-width: 830px){
+    .add-product-form .grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media screen and (max-width: 400px){
+    .add-product-form .grid{
+        grid-template-columns: 1fr;
+    }
+}

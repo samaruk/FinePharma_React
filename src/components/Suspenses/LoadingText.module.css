@@ -1,0 +1,24 @@
+.loadingText{
+  width: 200px;
+}
+.bar {
+  width: 15px;
+  height: 6px;
+  border-radius: 2px;
+  background-color: #4b9cdb;
+}
+.load-10 .bar {
+  animation: loadingJ 5s cubic-bezier(0.17, 0.37, 0.43, 0.67) infinite;
+}
+@keyframes loadingJ {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(200px, 0);
+    background-color: #f5634a;
+    width: 30px;
+  }
+}

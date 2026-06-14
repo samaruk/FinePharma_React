@@ -1,0 +1,90 @@
+.steps{
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.steps.mobile{
+	display: none;
+	flex-direction: column;
+	gap: 3rem;
+}
+.steps .step{
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.step .step__counter{
+	width: 2rem;
+	height: 2rem;
+	border-radius: 50%;
+	z-index: 3;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	font-weight: 600;
+	background: #aaaaaa;
+}
+
+.step .step__counter.passed{
+	background: var(--primary);
+	color: white;
+}
+.step .step__counter.active{
+	background: var(--secondary);
+	color: white;
+}
+
+.details{
+	position: absolute;
+	top: 100%;
+	max-width: 100px;
+	width: max-content;
+}
+.steps.mobile .details{
+	left: 120%;
+	top: 25%;
+}
+.details h5{
+	text-transform: capitalize;
+}
+
+.line {
+	position: absolute;
+	top: 50%;
+	left: 0;
+	height: 4px;
+	width: 100%;
+	background: #d8d8d8;
+	transform: translate(0, -50%);
+	z-index: 1;
+}
+.steps.mobile .line {
+	top: 0;
+	left: 50%;
+	height: 100%;
+	width: 4px;
+	transform: translate(-50%, 0);
+}
+.line .filler{
+	position: absolute;
+	left: 0;
+	top: 0;
+	height: 100%;
+	background: var(--primary);
+	transition: width 1s ease-in-out;
+}
+.steps.mobile .line .filler{
+	width: 100%;
+}
+
+@media screen and (max-width: 680px) {
+	.steps.mobile{
+		display: flex;
+	}
+	.steps.wide{
+		display: none;
+	}
+}
